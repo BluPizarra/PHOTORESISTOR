@@ -1,9 +1,9 @@
 # PHOTORESISTOR
 
-[![Arduino](https://img.shields.io/badge/Arduino-UNO%20R4%20WiFi-404258?style=for-the-badge&logo=arduino&logoColor=white)](https://www.arduino.cc/)
-[![C++](https://img.shields.io/badge/C%2B%2B-Arduino%20Sketch-474E68?style=for-the-badge&logo=cplusplus&logoColor=white)](https://isocpp.org/)
-[![Sensor](https://img.shields.io/badge/Input-LDR%20Photoresistor-50577A?style=for-the-badge)](PHOTORESISTOR/PHOTORESISTOR.ino)
-[![License: MIT](https://img.shields.io/badge/License-MIT-6B728E?style=for-the-badge)](LICENSE)
+[![Arduino](https://img.shields.io/badge/Arduino-UNO%20R4%20WiFi-000000?style=for-the-badge&logo=arduino&logoColor=white)](https://www.arduino.cc/)
+[![C++](https://img.shields.io/badge/C%2B%2B-Arduino%20Sketch-141414?style=for-the-badge&logo=cplusplus&logoColor=white)](https://isocpp.org/)
+[![Sensor](https://img.shields.io/badge/Input-LDR%20Photoresistor-242424?style=for-the-badge)](PHOTORESISTOR/PHOTORESISTOR.ino)
+[![License: MIT](https://img.shields.io/badge/License-MIT-333333?style=for-the-badge)](LICENSE)
 
 > **Ambient-light-sensing Arduino sketch that reads an LDR on `A5`, logs light conditions over serial, and drives two LEDs on digital pins `12` and `8`.**
 
